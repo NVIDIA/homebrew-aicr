@@ -5,13 +5,13 @@
 class Aicr < Formula
   desc "Discover, configure, and validate AI infrastructure on Kubernetes"
   homepage "https://github.com/NVIDIA/aicr"
-  version "1.4.0"
+  version "1.5.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/NVIDIA/aicr/releases/download/v1.4.0/aicr_1.4.0_darwin_amd64.tar.gz"
-      sha256 "2125652dc789a5c2b58e98983d304c369a8217f9d2ccd98696820a02b3ed0cbe"
+      url "https://github.com/NVIDIA/aicr/releases/download/v1.5.0/aicr_1.5.0_darwin_amd64.tar.gz"
+      sha256 "140c5dac0580feaa55511e39978c4b8fa8f2db89a07defac8f8a632d901f4d6d"
 
       define_method(:install) do
         bin.install "aicr"
@@ -20,8 +20,8 @@ class Aicr < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/NVIDIA/aicr/releases/download/v1.4.0/aicr_1.4.0_darwin_arm64.tar.gz"
-      sha256 "46671f6dcfe0bb6fea0de298253239d1f809a7d99a54a96b0f35cdf7e66b861c"
+      url "https://github.com/NVIDIA/aicr/releases/download/v1.5.0/aicr_1.5.0_darwin_arm64.tar.gz"
+      sha256 "c23575e098e56bf35a53d85c2c564558f2e9bf6ee601bff54a154130ca93be9d"
 
       define_method(:install) do
         bin.install "aicr"
@@ -33,8 +33,8 @@ class Aicr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/NVIDIA/aicr/releases/download/v1.4.0/aicr_1.4.0_linux_amd64.tar.gz"
-      sha256 "b427d9054733b36bb077f66475189e2a3e94a9fcb58adac1d06041ae06fe1792"
+      url "https://github.com/NVIDIA/aicr/releases/download/v1.5.0/aicr_1.5.0_linux_amd64.tar.gz"
+      sha256 "df25c148e8d175e83cde3b8cc406881033837a718264d3d7d6e3a2c8b2582188"
       define_method(:install) do
         bin.install "aicr"
         bin.install "aicr-attestation.sigstore.json" if File.exist? "aicr-attestation.sigstore.json"
@@ -42,8 +42,8 @@ class Aicr < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/NVIDIA/aicr/releases/download/v1.4.0/aicr_1.4.0_linux_arm64.tar.gz"
-      sha256 "3f0ac0bdefbab0b97eba2e66ed5a121f7d1c57dafac69e5cf9abbf3cf1b3be9e"
+      url "https://github.com/NVIDIA/aicr/releases/download/v1.5.0/aicr_1.5.0_linux_arm64.tar.gz"
+      sha256 "5aebe1193c0b0d85daa3466d46e48e62c2638751e335b0045ed8cbbd0a9b0e86"
       define_method(:install) do
         bin.install "aicr"
         bin.install "aicr-attestation.sigstore.json" if File.exist? "aicr-attestation.sigstore.json"
